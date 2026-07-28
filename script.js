@@ -3,7 +3,7 @@ const translations = {
     menu: "Weinkarte",
     subtitle: "Eine kuratierte Auswahl für besondere Momente",
     intro: "Von den uralten Weinbergen Anatoliens über die meeresgekühlten Hänge Thrakiens bis zu den Tälern von Kalecik sowie den Hochlagen von Tokat, Kappadokien und Denizli: Unsere Auswahl zeigt, wie einheimische und internationale Rebsorten durch Boden und Klima ihren eigenen Charakter entwickeln. Ergänzt wird dieses türkische Weinbauerbe durch die traditionsreiche Weinkultur Venetiens.",
-    all: "Alle Weine", white: "Weißwein", rose: "Roséwein", red: "Rotwein",
+    all: "Alle Weine", white: "Weißwein", rose: "Roséwein", red: "Rotwein", sparkling: "Schaumwein",
     bottle: "Flasche", wines: "Weine", close: "Schließen", producer: "Produzent",
     origin: "Herkunft", grapes: "Rebsorten",
     clickForDetails: "Geschichte & Verkostung", storyTitle: "Geschichte des Weins",
@@ -15,7 +15,7 @@ const translations = {
     menu: "Wine Menu",
     subtitle: "A curated collection for memorable moments",
     intro: "From Anatolia’s ancient vineyards and Thrace’s sea-cooled slopes to the Kalecik valley and the high plateaus of Tokat, Cappadocia and Denizli, our collection reveals how indigenous and international grapes gain a distinctive identity from their climate and soil. Türkiye’s rich wine heritage is complemented by the long-established winemaking tradition of Veneto.",
-    all: "All wines", white: "White", rose: "Rosé", red: "Red",
+    all: "All wines", white: "White", rose: "Rosé", red: "Red", sparkling: "Sparkling",
     bottle: "Bottle", wines: "Wines", close: "Close", producer: "Producer",
     origin: "Origin", grapes: "Grapes",
     clickForDetails: "Story & tasting notes", storyTitle: "The wine’s story",
@@ -27,7 +27,7 @@ const translations = {
     menu: "Şarap Menüsü",
     subtitle: "Unutulmaz anlar için özenle seçilmiş bir koleksiyon",
     intro: "Anadolu’nun kadim bağlarından Trakya’nın deniz esintili yamaçlarına; Kalecik vadisinden Tokat, Kapadokya ve Denizli’nin yüksek platolarına uzanan seçkimiz, yerli ve uluslararası üzümlerin iklim ile topraktan kazandığı özgün karakteri yansıtır. Türkiye’nin köklü bağcılık mirası, Veneto’nun uzun yıllara dayanan İtalyan şarap geleneğiyle tamamlanır.",
-    all: "Tüm şaraplar", white: "Beyaz", rose: "Roze", red: "Kırmızı",
+    all: "Tüm şaraplar", white: "Beyaz", rose: "Roze", red: "Kırmızı", sparkling: "Köpüklü",
     bottle: "Şişe", wines: "Şarap", close: "Kapat", producer: "Üretici",
     origin: "Üretim yeri", grapes: "Üzümler",
     clickForDetails: "Hikâye ve tadım notları", storyTitle: "Şarabın hikâyesi",
@@ -39,7 +39,7 @@ const translations = {
     menu: "Винная карта",
     subtitle: "Изысканная коллекция для незабываемых моментов",
     intro: "От древних виноградников Анатолии и склонов Фракии, охлаждаемых морским бризом, до долины Каледжик и высокогорных плато Токата, Каппадокии и Денизли — наша коллекция показывает, как местные и международные сорта обретают неповторимый характер благодаря климату и почве. Богатое наследие Турции дополнено давней винодельческой традицией Венето.",
-    all: "Все вина", white: "Белое", rose: "Розовое", red: "Красное",
+    all: "Все вина", white: "Белое", rose: "Розовое", red: "Красное", sparkling: "Игристое",
     bottle: "Бутылка", wines: "Вина", close: "Закрыть", producer: "Производитель",
     origin: "Регион", grapes: "Сорта винограда",
     clickForDetails: "История и дегустация", storyTitle: "История вина",
@@ -54,7 +54,8 @@ const L = (tr, en, de, ru) => ({ tr, en, de, ru });
 const service = {
   red: L("16–18 °C’de; ızgara kırmızı etler, ağır soslu yemekler ve olgun peynirlerle.", "Serve at 16–18°C with grilled red meats, rich sauces and mature cheeses.", "Bei 16–18 °C zu gegrilltem roten Fleisch, kräftigen Saucen und gereiftem Käse.", "Подавайте при 16–18 °C к красному мясу на гриле, насыщенным соусам и выдержанным сырам."),
   white: L("8–11 °C’de; deniz ürünleri, beyaz etler, salatalar ve hafif başlangıçlarla.", "Serve at 8–11°C with seafood, white meats, salads and light starters.", "Bei 8–11 °C zu Meeresfrüchten, hellem Fleisch, Salaten und leichten Vorspeisen.", "Подавайте при 8–11 °C к морепродуктам, белому мясу, салатам и лёгким закускам."),
-  rose: L("8–10 °C’de; mezeler, hafif makarnalar, salatalar ve gün batımı aperitifi olarak.", "Serve at 8–10°C with mezze, light pasta, salads or as a sunset aperitif.", "Bei 8–10 °C zu Mezze, leichter Pasta, Salaten oder als Aperitif zum Sonnenuntergang.", "Подавайте при 8–10 °C к мезе, лёгкой пасте, салатам или как аперитив на закате.")
+  rose: L("8–10 °C’de; mezeler, hafif makarnalar, salatalar ve gün batımı aperitifi olarak.", "Serve at 8–10°C with mezze, light pasta, salads or as a sunset aperitif.", "Bei 8–10 °C zu Mezze, leichter Pasta, Salaten oder als Aperitif zum Sonnenuntergang.", "Подавайте при 8–10 °C к мезе, лёгкой пасте, салатам или как аперитив на закате."),
+  sparkling: L("6–8 °C’de; aperitif olarak, hafif başlangıçlar ve kutlama anlarıyla.", "Serve at 6–8°C as an aperitif, with light starters or for celebrations.", "Bei 6–8 °C als Aperitif, zu leichten Vorspeisen oder besonderen Anlässen.", "Подавайте при 6–8 °C как аперитив, к лёгким закускам или для особых моментов.")
 };
 
 const wines = [
@@ -108,11 +109,18 @@ const wines = [
     notes: L("Böğürtlen, karadut, karabiber, is ve tatlı baharat; güçlü, yuvarlak ve çok uzun.", "Blackberry, mulberry, pepper, smoke and sweet spice; powerful, rounded and very long.", "Brombeere, Maulbeere, Pfeffer, Rauch und süße Gewürze; kraftvoll, rund und sehr lang.", "Ежевика, шелковица, перец, дым и сладкие специи; мощное, округлое и очень долгое.")
   },
   {
-    id: 8, brand: "Pamukkale", model: "Anfora Blush Rosé", category: "rose", price: 32,
-    image: "assets/wines/anfora-blush-standard.webp", producer: "Pamukkale", origin: "Denizli · Türkiye", grapes: "Kalecik Karası",
-    source: "https://iyisarap.plus/products/pamukkale-anfora-blush",
-    story: L("Denizli’nin gündüz-gece sıcaklık farkı, Kalecik Karası üzümünde hem aromatik olgunluk hem de canlı asidite oluşturur. Kısa kabuk teması ve serin fermantasyon, narin somon rengini ve taze meyveyi korur.", "Denizli’s day-to-night temperature swing develops both aromatic ripeness and bright acidity in Kalecik Karası. Brief skin contact and cool fermentation preserve its delicate salmon colour and fresh fruit.", "Die Temperaturunterschiede zwischen Tag und Nacht in Denizli fördern aromatische Reife und frische Säure. Kurzer Schalenkontakt und kühle Gärung bewahren die zarte Lachsfarbe.", "Перепад дневных и ночных температур в Денизли даёт Каледжик Карасы ароматическую зрелость и живую кислотность. Короткий контакт с кожицей и холодное брожение сохраняют нежный лососевый цвет."),
-    notes: L("Çilek, ahududu, gül yaprağı ve narenciye; hafif, canlı ve ferah.", "Strawberry, raspberry, rose petal and citrus; light, lively and refreshing.", "Erdbeere, Himbeere, Rosenblatt und Zitrus; leicht, lebendig und erfrischend.", "Клубника, малина, лепесток розы и цитрус; лёгкое, живое и освежающее.")
+    id: 8, brand: "Doluca", model: "Verano Blush", category: "rose", price: 32,
+    image: "assets/wines/verano-blush-standard.webp", producer: "Doluca", origin: "Saros · Türkiye", grapes: "Grenache",
+    source: "https://www.dolucawines.com/products/our-wines-detail/266/verano-blush",
+    story: L("Saros bağlarında yetişen Grenache üzümleri, ferah ve aromatik karakterlerini korumak için maserasyon uygulanmadan nazikçe preslenir. Bu yöntem Verano Blush’a zarif pembe rengini, canlı meyvesini ve kolay içimli yapısını kazandırır.", "Grenache grown in the Saros vineyards is gently pressed without maceration to preserve its refreshing aromatic character. This method gives Verano Blush its delicate pink colour, vivid fruit and easy-drinking style.", "Grenache aus den Weinbergen von Saros wird ohne Maischestandzeit sanft gepresst, um Frische und Aromatik zu bewahren. So erhält Verano Blush seine zarte Farbe, lebendige Frucht und unkomplizierte Art.", "Гренаш из виноградников Сароса мягко прессуют без мацерации, сохраняя свежесть и аромат. Так Verano Blush получает нежный цвет, яркий фруктовый характер и лёгкость."),
+    notes: L("Çilek, frambuaz, pembe greyfurt ve gül yaprağı; canlı, aromatik ve ferah.", "Strawberry, raspberry, pink grapefruit and rose petal; lively, aromatic and refreshing.", "Erdbeere, Himbeere, rosa Grapefruit und Rosenblatt; lebendig, aromatisch und erfrischend.", "Клубника, малина, розовый грейпфрут и лепестки розы; живое, ароматное и освежающее.")
+  },
+  {
+    id: 23, brand: "Doluca", model: "Bianca", category: "sparkling", price: 30,
+    image: "assets/wines/doluca-bianca-standard.webp", producer: "Doluca", origin: "Türkiye", grapes: "Narince + Sultaniye",
+    source: "https://www.dolucawines.com/products/our-wines-detail/54/bianca",
+    story: L("Narince ve Sultaniye üzümlerinin uyumuyla hazırlanan Bianca, meyvemsi karakteri ve ince kabarcıklarıyla ferah bir sek köpüklü şaraptır. Canlı yapısı onu aperitif ve kutlama anları için zarif bir seçim haline getirir.", "Made from a harmonious blend of Narince and Sultaniye, Bianca is a refreshing dry sparkling wine with bright fruit and fine bubbles. Its lively character makes it an elegant aperitif and celebration wine.", "Bianca verbindet Narince und Sultaniye zu einem erfrischenden trockenen Schaumwein mit klarer Frucht und feiner Perlage. Seine lebendige Art passt ideal als Aperitif und zu besonderen Momenten.", "Bianca сочетает Нариндже и Султание в свежем сухом игристом вине с яркими фруктами и тонкими пузырьками. Отличный аперитив и выбор для торжественных моментов."),
+    notes: L("Yeşil elma, narenciye ve beyaz çiçekler; ince kabarcık, gevrek asidite ve temiz bitiş.", "Green apple, citrus and white flowers; fine bubbles, crisp acidity and a clean finish.", "Grüner Apfel, Zitrus und weiße Blüten; feine Perlage, knackige Säure und klarer Nachhall.", "Зелёное яблоко, цитрус и белые цветы; тонкие пузырьки, свежая кислотность и чистое послевкусие.")
   },
   {
     id: 9, brand: "Kayra", model: "Buzbağ Klasik", category: "red", price: 13,
@@ -134,6 +142,13 @@ const wines = [
     source: "https://www.iwsc.net/results/detail/141538/kayra-buzbag-rezerv-beyaz-emir-narince-2021",
     story: L("Kapadokya’nın volkanik topraklarında yetişen Emir’in mineral, gergin yapısı; Tokat’ın Narince üzümünün çiçeksi ve meyvemsi zenginliğiyle birleşir. Rezerv yaklaşımı, dokuyu derinleştirirken iki yerli üzümün tazeliğini korumayı amaçlar.", "Mineral, taut Emir from Cappadocia’s volcanic soils meets the floral and fruity generosity of Tokat’s Narince. The reserve approach adds texture while preserving the freshness of both indigenous grapes.", "Mineralischer, straffer Emir aus den vulkanischen Böden Kappadokiens trifft auf den blumig-fruchtigen Narince aus Tokat. Der Reserve-Stil vertieft die Textur und bewahrt zugleich die Frische beider Sorten.", "Минеральный и собранный Эмир с вулканических почв Каппадокии соединяется с цветочно-фруктовым Нариндже из Токата. Резервный стиль добавляет текстуру, сохраняя свежесть обоих местных сортов."),
     notes: L("Limon kabuğu, kayısı, portakal çiçeği ve ıslak taş; katmanlı, canlı ve mineral.", "Lemon peel, apricot, orange blossom and wet stone; layered, lively and mineral.", "Zitronenschale, Aprikose, Orangenblüte und nasser Stein; vielschichtig, lebendig und mineralisch.", "Лимонная цедра, абрикос, апельсиновый цвет и мокрый камень; многослойное, живое и минеральное.")
+  },
+  {
+    id: 22, brand: "Kayra", model: "Buzbağ Rezerv Beyaz 2022", category: "white", price: 22,
+    image: "assets/wines/buzbag-reserve-white-standard.webp", producer: "Kayra", origin: "Nevşehir & Tokat · Türkiye", grapes: "Emir + Narince",
+    source: "https://www.iwsc.net/results/detail/141538/kayra-buzbag-rezerv-beyaz-emir-narince-2021",
+    story: L("2022 rekoltesinde Kapadokya’nın mineral Emir üzümü, Tokat’ın çiçeksi ve meyvemsi Narince’siyle buluşur. Rezerv yaklaşımı, iki yerli üzümün canlılığını korurken şaraba daha katmanlı ve dengeli bir doku kazandırır.", "In the 2022 vintage, mineral Emir from Cappadocia meets floral, fruit-led Narince from Tokat. The reserve approach preserves the freshness of both indigenous grapes while adding layered, balanced texture.", "Im Jahrgang 2022 trifft mineralischer Emir aus Kappadokien auf blumig-fruchtigen Narince aus Tokat. Der Reserve-Stil bewahrt die Frische beider autochthoner Sorten und verleiht zusätzliche Tiefe.", "В урожае 2022 года минеральный Эмир из Каппадокии сочетается с цветочно-фруктовым Нариндже из Токата. Резервный стиль сохраняет свежесть и добавляет глубину."),
+    notes: L("Limon kabuğu, kayısı, portakal çiçeği ve mineral dokunuşlar; canlı, katmanlı ve dengeli.", "Lemon peel, apricot, orange blossom and mineral accents; lively, layered and balanced.", "Zitronenschale, Aprikose, Orangenblüte und mineralische Akzente; lebendig, vielschichtig und ausgewogen.", "Лимонная цедра, абрикос, цветы апельсина и минеральные оттенки; живое, многослойное и сбалансированное.")
   },
   {
     id: 12, brand: "Kayra", model: "Leona Blush Rosé 2024", category: "rose", price: 17,
@@ -184,7 +199,28 @@ const wines = [
     notes: L("Siyah erik, böğürtlen, karabiber, karanfil, vanilya ve hafif is; dengeli ve baharatlı.", "Black plum, blackberry, pepper, clove, vanilla and gentle smoke; balanced and spicy.", "Schwarze Pflaume, Brombeere, Pfeffer, Nelke, Vanille und feiner Rauch; ausgewogen und würzig.", "Чёрная слива, ежевика, перец, гвоздика, ваниль и лёгкий дым; сбалансированное и пряное.")
   },
   {
-    id: 19, brand: "Cielo e Terra", model: "Cielo Sauvignon", category: "white", price: 22,
+    id: 24, brand: "Kayra", model: "Terra Öküzgözü", category: "red", price: 19,
+    image: "assets/wines/terra-okuzgozu-standard.webp", producer: "Kayra", origin: "Elazığ · Türkiye", grapes: "Öküzgözü",
+    source: "https://www.diageoturkiye.com/markalarimiz/katalog/terra-okuzgozu.html",
+    story: L("Elazığ’ın yüksek rakımlı bağlarında yetişen Öküzgözü, adını iri ve koyu renkli tanelerinden alan kadim bir Anadolu üzümüdür. Terra, üzümün canlı asiditesini ve sulu kırmızı meyve karakterini temiz, dengeli bir stilde öne çıkarır.", "High-grown in Elazığ, Öküzgözü is an ancient Anatolian grape named for its large, dark berries. Terra highlights its vivid acidity and juicy red-fruit character in a clean, balanced style.", "Öküzgözü aus den Höhenlagen Elazığs ist eine uralte anatolische Sorte, benannt nach ihren großen dunklen Beeren. Terra betont ihre lebendige Säure und saftige rote Frucht.", "Окюзгёзю из высокогорных виноградников Элязыга — древний анатолийский сорт, названный за крупные тёмные ягоды. Terra подчёркивает его живую кислотность и сочные красные фрукты."),
+    notes: L("Vişne, nar, kırmızı erik ve ince baharat; orta gövde, canlı asidite ve yumuşak tanen.", "Sour cherry, pomegranate, red plum and gentle spice; medium body, vivid acidity and soft tannins.", "Sauerkirsche, Granatapfel, rote Pflaume und feine Würze; mittlerer Körper, lebendige Säure und weiches Tannin.", "Вишня, гранат, красная слива и тонкие специи; среднее тело, живая кислотность и мягкие танины.")
+  },
+  {
+    id: 25, brand: "Kayra", model: "Terra Boğazkere", category: "red", price: 19,
+    image: "assets/wines/terra-bogazkere-standard.webp", producer: "Kayra", origin: "Diyarbakır · Türkiye", grapes: "Boğazkere",
+    source: "https://www.diageoturkiye.com/markalarimiz/katalog/terra-bogazkere.html",
+    story: L("Diyarbakır’ın sıcak ve kurak koşullarında olgunlaşan Boğazkere, yoğun renk, güçlü tanen ve baharatlı yapı geliştiren yerli bir üzüm çeşididir. Terra yorumu bu karakteri olgun siyah meyve ve dengeli bir gövdeyle sunar.", "Ripened in Diyarbakır’s warm, dry conditions, Boğazkere is an indigenous grape known for deep colour, firm tannins and spice. Terra presents that power with ripe black fruit and balanced body.", "Boğazkere reift im warmen, trockenen Klima Diyarbakırs und ist für tiefe Farbe, kräftiges Tannin und Würze bekannt. Terra verbindet diese Kraft mit reifer dunkler Frucht und ausgewogenem Körper.", "Богазкере созревает в жарком сухом климате Диярбакыра и известен насыщенным цветом, мощными танинами и пряностью. Terra соединяет эту силу со спелыми тёмными фруктами."),
+    notes: L("Böğürtlen, siyah erik, meyan kökü ve karabiber; dolgun gövde, belirgin tanen ve uzun bitiş.", "Blackberry, black plum, liquorice and black pepper; full body, firm tannins and a long finish.", "Brombeere, schwarze Pflaume, Lakritz und schwarzer Pfeffer; voller Körper, markantes Tannin und langer Nachhall.", "Ежевика, чёрная слива, лакрица и чёрный перец; полное тело, выраженные танины и долгое послевкусие.")
+  },
+  {
+    id: 26, brand: "Kayra", model: "Terra Cabernet Sauvignon · Merlot", category: "red", price: 19,
+    image: "assets/wines/terra-cabernet-merlot-standard.webp", producer: "Kayra", origin: "Türkiye", grapes: "Cabernet Sauvignon + Merlot",
+    source: "https://www.diageoturkiye.com/markalarimiz/katalog/terra-cabernet-sauvignon-merlot.html",
+    story: L("Anadolu’nun seçkin bağlarından Cabernet Sauvignon ve Merlot aynı kupajda buluşur. Cabernet Sauvignon yapıyı ve taneni, Merlot ise olgun meyveyi ve yumuşaklığı getirerek dengeli, kolay eşleşen bir kırmızı oluşturur.", "Cabernet Sauvignon and Merlot from selected Anatolian vineyards meet in one blend. Cabernet provides structure and tannin while Merlot adds ripe fruit and softness, creating a balanced, versatile red.", "Cabernet Sauvignon und Merlot aus ausgewählten anatolischen Lagen vereinen sich: Cabernet bringt Struktur und Tannin, Merlot reife Frucht und Geschmeidigkeit. Das Ergebnis ist ein ausgewogener, vielseitiger Rotwein.", "Каберне Совиньон и Мерло из отборных анатолийских виноградников соединяются в купаже: Каберне даёт структуру и танины, Мерло — спелые фрукты и мягкость."),
+    notes: L("Siyah frenk üzümü, erik, vişne ve sedir; dengeli tanen, yuvarlak gövde ve kalıcı bitiş.", "Blackcurrant, plum, sour cherry and cedar; balanced tannins, rounded body and a persistent finish.", "Schwarze Johannisbeere, Pflaume, Sauerkirsche und Zeder; ausgewogenes Tannin, runder Körper und langer Nachhall.", "Чёрная смородина, слива, вишня и кедр; сбалансированные танины, округлое тело и стойкое послевкусие.")
+  },
+  {
+    id: 19, brand: "Cielo e Terra", model: "Cielo Sauvignon Blanc", category: "white", price: 22,
     image: "assets/wines/cielo-sauvignon-standard.webp", producer: "Cielo e Terra", origin: "Veneto IGT · Italia", grapes: "Sauvignon Blanc",
     source: "https://cieloeterravini.com/en/vini/page/3/",
     story: L("1908’e uzanan Cielo ailesi geleneğinin Veneto yorumudur. Bölgenin serin akşamları Sauvignon Blanc’ın doğal asiditesini ve aromatik canlılığını korur; taze, doğrudan ve modern bir beyaz stil hedeflenir.", "A Veneto expression shaped by the Cielo family tradition dating to 1908. Cool regional evenings protect Sauvignon Blanc’s natural acidity and aromatic lift, creating a fresh, direct modern white.", "Ein Veneto-Ausdruck aus der seit 1908 gewachsenen Tradition der Familie Cielo. Kühle Abende bewahren die natürliche Säure und Aromatik des Sauvignon Blanc.", "Венетская интерпретация традиции семьи Cielo, начавшейся в 1908 году. Прохладные вечера сохраняют природную кислотность и ароматическую свежесть Совиньон Блана."),
@@ -198,22 +234,22 @@ const wines = [
     notes: L("Sarı elma, armut, limon ve beyaz çiçek; yuvarlak dokulu, taze ve dengeli.", "Yellow apple, pear, lemon and white flowers; rounded, fresh and balanced.", "Gelber Apfel, Birne, Zitrone und weiße Blüten; rund, frisch und ausgewogen.", "Жёлтое яблоко, груша, лимон и белые цветы; округлое, свежее и сбалансированное.")
   },
   {
-    id: 21, brand: "Cielo e Terra", model: "Cielo Pinot Grigio", category: "white", price: 22,
+    id: 21, brand: "Cielo e Terra", model: "Cielo Pinot Grigio White", category: "white", price: 22,
     image: "assets/wines/cielo-pinot-grigio-standard.webp", producer: "Cielo e Terra", origin: "Delle Venezie DOC · Italia", grapes: "Pinot Grigio",
     source: "https://cieloeterravini.com/en/vini/page/3/",
     story: L("Delle Venezie DOC coğrafyasının serin etkisi, Pinot Grigio’da ince aromalar ve gevrek asidite oluşturur. Nazik presleme ve serin fermantasyon, hafif gövdeli İtalyan stilinin temizliğini korur.", "The cool influence of the Delle Venezie DOC area gives Pinot Grigio delicate aromas and crisp acidity. Gentle pressing and cool fermentation preserve the purity of its light Italian style.", "Der kühle Einfluss des Delle-Venezie-DOC-Gebiets verleiht Pinot Grigio feine Aromen und knackige Säure. Sanfte Pressung und kühle Gärung bewahren den klaren, leichten italienischen Stil.", "Прохладное влияние зоны Delle Venezie DOC даёт Пино Гриджо тонкий аромат и хрустящую кислотность. Мягкое прессование и холодное брожение сохраняют чистый лёгкий итальянский стиль."),
     notes: L("Yeşil armut, limon, beyaz çiçek ve badem; hafif, kuru ve canlı bitişli.", "Green pear, lemon, white flowers and almond; light, dry and vividly finished.", "Grüne Birne, Zitrone, weiße Blüten und Mandel; leicht, trocken und lebendig im Nachhall.", "Зелёная груша, лимон, белые цветы и миндаль; лёгкое, сухое и живое.")
   },
   {
-    id: 22, brand: "Cielo e Terra", model: "Cielo Pinot Noir", category: "red", price: 22,
-    image: "assets/wines/cielo-pinot-noir-standard.webp", producer: "Cielo e Terra", origin: "Tre Venezie IGT · Italia", grapes: "Pinot Noir",
-    source: "https://cieloeterravini.com/en/vini/page/3/",
-    story: L("Tre Venezie’nin daha serin bağ koşulları Pinot Noir’nın narin kabuğunu, kırmızı meyvesini ve zarif yapısını destekler. Üretim, ağır ekstraksiyon yerine meyve saflığını ve ipeksi içimi koruyan dengeli bir stil üzerine kuruludur.", "The cooler vineyards of Tre Venezie support Pinot Noir’s delicate skins, red fruit and elegant shape. Winemaking favours fruit purity and a silky flow rather than heavy extraction.", "Die kühleren Lagen der Tre Venezie unterstützen die zarte Schale, rote Frucht und elegante Struktur des Pinot Noir. Der Ausbau setzt auf Fruchtreinheit und seidigen Fluss statt starke Extraktion.", "Более прохладные виноградники Тре Венецие поддерживают тонкую кожицу, красные ягоды и элегантность Пино Нуара. Винификация делает акцент на чистоте фрукта и шелковистой текстуре, а не на тяжёлой экстракции."),
-    notes: L("Kiraz, frambuaz, menekşe ve hafif baharat; zarif gövde, yumuşak tanen ve temiz bitiş.", "Cherry, raspberry, violet and gentle spice; elegant body, soft tannins and a clean finish.", "Kirsche, Himbeere, Veilchen und feine Würze; eleganter Körper, weiches Tannin und klarer Nachhall.", "Вишня, малина, фиалка и лёгкие специи; элегантное тело, мягкие танины и чистое послевкусие.")
+    id: 27, brand: "Cielo e Terra", model: "Cielo Pinot Grigio Rosé", category: "rose", price: 22,
+    image: "assets/wines/cielo-pinot-grigio-rose-standard.webp", producer: "Cielo e Terra", origin: "Delle Venezie DOC · Italia", grapes: "Pinot Grigio",
+    source: "https://cielo1908.com/wp-content/uploads/2024/03/Cielo-Blu_pinot_grigio_rose_en.pdf",
+    story: L("Delle Venezie DOC bağlarından Pinot Grigio, üzüm kabuğunun narin pembe tonunu ve taze meyveyi koruyan hassas bir yöntemle işlenir. Serin fermantasyon, zarif rengi, canlı asiditeyi ve temiz İtalyan roze stilini öne çıkarır.", "Pinot Grigio from the Delle Venezie DOC is handled gently to retain the grape skins’ delicate pink hue and fresh fruit. Cool fermentation highlights elegant colour, vivid acidity and a clean Italian rosé style.", "Pinot Grigio aus der DOC Delle Venezie wird besonders schonend verarbeitet, damit die zarte Roséfarbe und frische Frucht erhalten bleiben. Kühle Gärung betont lebendige Säure und den klaren italienischen Stil.", "Пино Гриджо из зоны Delle Venezie DOC бережно перерабатывают, сохраняя нежный розовый оттенок и свежие фрукты. Холодное брожение подчёркивает живую кислотность и чистый итальянский стиль."),
+    notes: L("Çilek, pembe greyfurt, şeftali ve kavun; gevrek, mineral ve kırmızı meyveli bitiş.", "Strawberry, pink grapefruit, peach and melon; crisp, mineral and red-fruited on the finish.", "Erdbeere, rosa Grapefruit, Pfirsich und Melone; knackig, mineralisch und rotfruchtig im Nachhall.", "Клубника, розовый грейпфрут, персик и дыня; свежее, минеральное, с ягодным послевкусием.")
   }
 ];
 
-const categoryOrder = ["red", "white", "rose"];
+const categoryOrder = ["red", "white", "rose", "sparkling"];
 let language = "de";
 let activeCategory = "all";
 let activeWineId = null;
