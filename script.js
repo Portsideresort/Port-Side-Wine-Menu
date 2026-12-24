@@ -2,7 +2,7 @@ const translations = {
   de: {
     menu: "Weinkarte",
     subtitle: "Eine kuratierte Auswahl für besondere Momente",
-    intro: "Von den uralten Weinbergen Anatoliens über die meeresgekühlten Hänge Thrakiens bis zu den Tälern von Kalecik sowie den Hochlagen von Tokat und Denizli reicht unsere Auswahl. Sie zeigt, wie einheimische und internationale Rebsorten durch Boden und Klima ihren eigenen Charakter entwickeln. Weine aus dem italienischen Veneto und dem südfranzösischen Pays d’Oc ergänzen die Auswahl.",
+    intro: "Von den uralten Weinbergen Anatoliens über die meeresgekühlten Hänge Thrakiens bis zu den Tälern von Kalecik sowie den Hochlagen von Tokat und Denizli reicht unsere Auswahl. Sie zeigt, wie einheimische und internationale Rebsorten durch Boden und Klima ihren eigenen Charakter entwickeln. Weine aus dem italienischen Veneto ergänzen die Auswahl.",
     all: "Alle Weine", white: "Weißwein", rose: "Roséwein", red: "Rotwein", sparkling: "Schaumwein",
     bottle: "Flasche", wines: "Weine", close: "Schließen", producer: "Produzent",
     origin: "Herkunft", grapes: "Rebsorten",
@@ -14,7 +14,7 @@ const translations = {
   en: {
     menu: "Wine Menu",
     subtitle: "A curated collection for memorable moments",
-    intro: "From Anatolia’s ancient vineyards and Thrace’s sea-cooled slopes to the Kalecik valley and the high plateaus of Tokat and Denizli, our collection reveals how indigenous and international grapes gain a distinctive identity from their climate and soil. Wines from the Veneto in Italy and the Pays d’Oc in southern France complete the selection.",
+    intro: "From Anatolia’s ancient vineyards and Thrace’s sea-cooled slopes to the Kalecik valley and the high plateaus of Tokat and Denizli, our collection reveals how indigenous and international grapes gain a distinctive identity from their climate and soil. Wines from Italy’s Veneto region complete the selection.",
     all: "All wines", white: "White", rose: "Rosé", red: "Red", sparkling: "Sparkling",
     bottle: "Bottle", wines: "Wines", close: "Close", producer: "Producer",
     origin: "Origin", grapes: "Grapes",
@@ -26,7 +26,7 @@ const translations = {
   tr: {
     menu: "Şarap Menüsü",
     subtitle: "Unutulmaz anlar için özenle seçilmiş bir koleksiyon",
-    intro: "Anadolu’nun kadim bağlarından Trakya’nın deniz esintili yamaçlarına uzanan seçkimizde Kalecik Vadisi, Tokat ve Denizli’den şaraplar da yer alıyor. Türkiye’nin yerli ve uluslararası üzüm çeşitlerine İtalya’nın Veneto bölgesinden ve Fransa’nın güneyindeki Pays d’Oc bağlarından şaraplar eşlik ediyor.",
+    intro: "Anadolu’nun kadim bağlarından Trakya’nın deniz esintili yamaçlarına uzanan seçkimizde Kalecik Vadisi, Tokat ve Denizli’den şaraplar da yer alıyor. Bu seçkiyi İtalya’nın Veneto bölgesinden şaraplar tamamlıyor.",
     all: "Tüm şaraplar", white: "Beyaz", rose: "Roze", red: "Kırmızı", sparkling: "Köpüklü",
     bottle: "Şişe", wines: "Şarap", close: "Kapat", producer: "Üretici",
     origin: "Üretim yeri", grapes: "Üzümler",
@@ -38,7 +38,7 @@ const translations = {
   ru: {
     menu: "Винная карта",
     subtitle: "Изысканная коллекция для незабываемых моментов",
-    intro: "От древних виноградников Анатолии и склонов Фракии, охлаждаемых морским бризом, до долины Каледжик и высокогорных плато Токата и Денизли — наша коллекция показывает, как местные и международные сорта обретают неповторимый характер благодаря климату и почве. Коллекцию дополняют вина из итальянского региона Венето и французского Пеи д’Ок.",
+    intro: "От древних виноградников Анатолии и склонов Фракии, охлаждаемых морским бризом, до долины Каледжик и высокогорных плато Токата и Денизли — наша коллекция показывает, как местные и международные сорта обретают неповторимый характер благодаря климату и почве. Коллекцию дополняют вина из итальянского региона Венето.",
     all: "Все вина", white: "Белое", rose: "Розовое", red: "Красное", sparkling: "Игристое",
     bottle: "Бутылка", wines: "Вина", close: "Закрыть", producer: "Производитель",
     origin: "Регион", grapes: "Сорта винограда",
@@ -58,15 +58,6 @@ const service = {
   sparkling: L("6–8 °C’de; aperitif olarak, hafif başlangıçlar ve kutlama anlarıyla.", "Serve at 6–8°C as an aperitif, with light starters or for celebrations.", "Bei 6–8 °C als Aperitif, zu leichten Vorspeisen oder besonderen Anlässen.", "Подавайте при 6–8 °C как аперитив, к лёгким закускам или для особых моментов.")
 };
 
-const chenetMerlot = {
-  brand: "JP. Chenet", model: "Original Merlot", category: "red",
-  image: "assets/wines/jp-chenet-merlot-standard.webp", producer: "JP. Chenet", origin: "Pays d’Oc IGP · France", grapes: "Merlot",
-  source: "https://www.jpchenet.com/merlot/?lang=en",
-  story: L("Fransa’nın güneyindeki Pays d’Oc bağlarından gelen Merlot üzümleri tam olgunlukta toplanır. Şarap, taze meyve aromalarını koruması için tankta dinlendirilir.", "The Merlot grapes ripen in the Mediterranean vineyards of the Pays d’Oc in southern France. After fermentation the wine rests in tanks to preserve its fresh fruit aromas.", "Die Merlot-Trauben reifen im mediterranen Klima des südfranzösischen Pays d’Oc. Nach der Gärung ruht der Wein im Tank, um seine frischen Fruchtaromen zu bewahren.", "Мерло созревает на средиземноморских виноградниках Пеи д’Ок на юге Франции. После брожения вино выдерживают в резервуарах, чтобы сохранить свежие фруктовые ароматы."),
-  notes: L("Kiraz, ahududu ve siyah frenk üzümü. Yumuşak içimli, bitişte hafif çikolata ve baharat notaları.", "Cherry, raspberry and blackcurrant, with a smooth texture and a hint of chocolate and spice on the finish.", "Kirsche, Himbeere und schwarze Johannisbeere. Weich am Gaumen mit einem Hauch von Schokolade und Gewürzen im Abgang.", "Вишня, малина и чёрная смородина. Мягкий вкус с оттенками шоколада и пряностей в послевкусии."),
-  service: L("15–17 °C’de taze otlarla fırınlanmış tavuk veya şarküteri tabağıyla servis edin.", "Serve at 15–17°C with herb-roasted chicken or a charcuterie board.", "Bei 15–17 °C zu Brathähnchen mit Kräutern oder einer Aufschnittplatte servieren.", "Подавайте при 15–17 °C к запечённой с травами курице или к мясному ассорти.")
-};
-
 const wines = [
   {
     id: 1, brand: "Doluca", model: "DLC Kalecik Karası", category: "red", price: 20,
@@ -83,7 +74,7 @@ const wines = [
     notes: L("Olgun sarı meyveler, narenciye, tereyağı, vanilya ve ince tost; kadifemsi ve uzun.", "Ripe yellow fruit, citrus, butter, vanilla and fine toast; velvety with a long finish.", "Reife gelbe Früchte, Zitrus, Butter, Vanille und feiner Toast; samtig und lang.", "Спелые жёлтые фрукты, цитрус, сливочное масло, ваниль и тонкий тост; бархатистое и долгое.")
   },
   {
-    id: 4, brand: "Doluca", model: "Sarafin Merlot", category: "red", price: 20,
+    id: 4, brand: "Doluca", model: "Sarafin Merlot", category: "red", price: 40,
     image: "assets/wines/sarafin-merlot-standard.webp", producer: "Sarafin · Doluca", origin: "Saros · Türkiye", grapes: "Merlot",
     source: "https://www.dolucawines.com/products/our-wines-detail/30/sarafin-merlot",
     story: L("Saros’un deniz esintileri gündüz sıcaklığını dengeler, olgunlaşma süresini uzatır ve Merlot’nun meyve yoğunluğunu geliştirir. Şarap 225 litrelik Fransız meşe fıçılarında 12 ay dinlendirilerek kadifemsi ve karmaşık bir yapıya ulaşır.", "Saros sea breezes temper daytime heat, extend ripening and build Merlot’s fruit concentration. Twelve months in 225-litre French-oak barrels creates a velvety, layered wine.", "Die Meeresbrisen von Saros mildern die Tageshitze, verlängern die Reife und fördern die Fruchtkonzentration. Zwölf Monate in 225-Liter-Barriques aus französischer Eiche verleihen samtige Tiefe.", "Морские бризы Сароса смягчают дневную жару, продлевают созревание и усиливают фруктовость Мерло. 12 месяцев в 225-литровых французских барриках создают бархатистую многослойность."),
@@ -229,9 +220,7 @@ const wines = [
     source: "https://cielo1908.com/wp-content/uploads/2024/03/Cielo-Blu_pinot_grigio_rose_en.pdf",
     story: L("Delle Venezie DOC bağlarından Pinot Grigio, üzüm kabuğunun narin pembe tonunu ve taze meyveyi koruyan hassas bir yöntemle işlenir. Serin fermantasyon, zarif rengi, canlı asiditeyi ve temiz İtalyan roze stilini öne çıkarır.", "Pinot Grigio from the Delle Venezie DOC is handled gently to retain the grape skins’ delicate pink hue and fresh fruit. Cool fermentation highlights elegant colour, vivid acidity and a clean Italian rosé style.", "Pinot Grigio aus der DOC Delle Venezie wird besonders schonend verarbeitet, damit die zarte Roséfarbe und frische Frucht erhalten bleiben. Kühle Gärung betont lebendige Säure und den klaren italienischen Stil.", "Пино Гриджо из зоны Delle Venezie DOC бережно перерабатывают, сохраняя нежный розовый оттенок и свежие фрукты. Холодное брожение подчёркивает живую кислотность и чистый итальянский стиль."),
     notes: L("Çilek, pembe greyfurt, şeftali ve kavun; gevrek, mineral ve kırmızı meyveli bitiş.", "Strawberry, pink grapefruit, peach and melon; crisp, mineral and red-fruited on the finish.", "Erdbeere, rosa Grapefruit, Pfirsich und Melone; knackig, mineralisch und rotfruchtig im Nachhall.", "Клубника, розовый грейпфрут, персик и дыня; свежее, минеральное, с ягодным послевкусием.")
-  },
-  { ...chenetMerlot, id: 31, volume: null, price: 20 },
-  { ...chenetMerlot, id: 32, volume: "75 cl", price: 15 }
+  }
 ];
 
 const categoryOrder = ["red", "white", "rose", "sparkling"];
